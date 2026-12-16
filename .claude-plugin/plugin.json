@@ -20,5 +20,8 @@
     "mail"
   ],
   "privacyPolicyUrl": "https://irlsend.com/privacy/",
+  "termsOfServiceUrl": "https://irlsend.com/terms/",
+  "supportUrl": "https://irlsend.com/support/",
+  "documentationUrl": "https://github.com/LLM-preneur/irlsend-skills#readme",
   "icon": ".claude-plugin/icon.png"
 }
