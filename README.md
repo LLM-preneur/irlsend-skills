@@ -93,9 +93,27 @@ user adds addresses and sees the result first:
 | Fax, up to 3 pages plus a cover page, one a day | Free at irlsend.com/fax/free/ |
 | Postcard | shown on the card page |
 
-## Privacy
+## Use it as a Claude plugin
 
-Skills never pass a street address, phone number, fax number or email to the server: people type those on irlsend.com.
+This repository is also a Claude Code plugin: it adds all the skills and connects the IRLsend MCP server
+(`.mcp.json`), so nothing else needs setting up.
+
+```
+/plugin marketplace add LLM-preneur/irlsend-skills
+/plugin install irlsend@irlsend
+```
+
+## What the plugin sends, and where
+
+- It connects one remote MCP server, `https://mcp.irlsend.com/mcp` (IRLsend, run by Vela Partners Management LLC). It
+  runs no hooks, scripts or local programs.
+- When you ask for a letter, fax or card, the agent sends the server what the tool needs: the kind of letter or card,
+  your story or message in your words, first names, the sign-off, an IRS form number and a US state. The server
+  returns a link to a page on irlsend.com.
+- Street addresses, phone numbers, fax numbers and emails are never sent to the server: you type them on irlsend.com,
+  where you see the result and pay. Nothing is mailed or faxed until you pay there.
+- Privacy policy: https://irlsend.com/privacy/
+
 Letters are standard letters filled with the user's facts, not legal advice.
 
 ## License

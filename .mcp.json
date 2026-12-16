@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "irlsend": {
+      "type": "http",
+      "url": "https://mcp.irlsend.com/mcp?via=plugin"
+    }
+  }
+}

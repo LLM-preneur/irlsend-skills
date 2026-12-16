@@ -1,0 +1,16 @@
+{
+  "name": "irlsend",
+  "owner": {
+    "name": "IRLsend",
+    "url": "https://irlsend.com"
+  },
+  "description": "IRLsend: mail letters, fax forms and send printed cards from your agent.",
+  "plugins": [
+    {
+      "name": "irlsend",
+      "source": "./",
+      "description": "Mail letters by USPS (certified mail with tracking), fax IRS and other forms without a fax machine, and send real printed cards, with 50 skills that write them for you. Writing is free; mailing and faxing are paid on irlsend.com.",
+      "version": "1.0.0"
+    }
+  ]
+}

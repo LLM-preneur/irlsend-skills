@@ -1,0 +1,24 @@
+{
+  "name": "irlsend",
+  "displayName": "IRLsend",
+  "version": "1.0.0",
+  "description": "Mail letters by USPS (certified mail with tracking), fax IRS and other forms without a fax machine, and send real printed cards, with 50 skills that write them for you. Writing is free; mailing and faxing are paid on irlsend.com.",
+  "author": {
+    "name": "IRLsend",
+    "url": "https://irlsend.com"
+  },
+  "homepage": "https://irlsend.com",
+  "repository": "https://github.com/LLM-preneur/irlsend-skills",
+  "license": "MIT",
+  "keywords": [
+    "certified-mail",
+    "fax",
+    "irs",
+    "letters",
+    "postcards",
+    "landlord",
+    "mail"
+  ],
+  "privacyPolicyUrl": "https://irlsend.com/privacy/",
+  "icon": ".claude-plugin/icon.png"
+}
